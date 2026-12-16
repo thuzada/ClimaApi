@@ -1,4 +1,4 @@
-# ☁️ ClimaAPI
+# ClimaAPI
 
 API REST em **Java + Spring Boot** que consulta a previsão do tempo de **Belo Horizonte** na [Open-Meteo](https://open-meteo.com/) e devolve os dados por um endpoint próprio.
 
